@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "isp-attack-surface"
+version = "0.1.0"
+description = "Mapeia a superfície de ataque de um domínio ou ASN de ISP e gera relatório com nota de risco."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Jorge Henrique Moreira e Silva"}]
+keywords = ["isp", "appsec", "scanner", "attack-surface", "tls", "subdominios"]
+dependencies = []
+
+[project.scripts]
+isp-surface = "isp_attack_surface.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["isp_attack_surface*"]
